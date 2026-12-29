@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this knowledge graph, please cite it as below. README.md's How to cite section has details."
+title: "Mental Health Knowledge Graph"
+type: dataset
+version: "1.0"
+date-released: "2026-08-29"
+authors:
+  - family-names: "Katineedi"
+    given-names: "Ajay"
+    affiliation: "Samyama"
+# No SPDX licence fits the data, so `license` is left out: open: three US federal sources (public domain) and a simulated population generated with Synthea (Apache-2.0); no source restricts redistribution.
+# See the README's License section and the dataset card.
+repository-code: "https://github.com/samyama-ai/mental-health-kg"
+repository-artifact: "https://huggingface.co/datasets/VaidhyaMegha/mental-health-kg/tree/75a3da9a280cc723ff1ee48324dc8d9e4f615a11"
+abstract: "US behavioural-health provision as a property graph: which facilities exist and what they offer, which clinicians are licensed to practise, where the federal government designates a shortage, and a simulated population to measure coverage against. 113,710 nodes and 1,665,153 edges from FindTreatment.gov (SAMHSA), the NPPES NPI Registry (CMS) and HRSA shortage areas; licence numbers are removed and every patient is synthetic (Synthea)."
+keywords:
+  - "knowledge-graph"
+  - "samyama"
+  - "property-graph"
+  - "mental health"
+  - "behavioural health"
+  - "health systems"
+  - "NPPES"
+  - "HRSA"
+  - "Synthea"
+# The Zenodo DOI for release v1.0 is added here once the deposit is published (KG-06).

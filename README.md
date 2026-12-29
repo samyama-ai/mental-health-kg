@@ -222,6 +222,32 @@ pyproject.toml
 | HRSA HPSA | [data.hrsa.gov](https://data.hrsa.gov/data/download) |
 | Synthea (MITRE) | [github.com/synthetichealth/synthea](https://github.com/synthetichealth/synthea) |
 
+## How to cite
+
+If you use this knowledge graph, cite the release you used. This is release v1.0, published
+on Hugging Face at a pinned revision. [`CITATION.cff`](CITATION.cff) carries the same metadata in
+machine-readable form, and GitHub's "Cite this repository" button reads it.
+
+```bibtex
+@misc{mental_health_kg_2026,
+  title        = {{Mental Health Knowledge Graph}},
+  author       = {Katineedi, Ajay},
+  year         = {2026},
+  version      = {1.0},
+  publisher    = {Hugging Face},
+  howpublished = {\url{https://huggingface.co/datasets/VaidhyaMegha/mental-health-kg/tree/75a3da9a280cc723ff1ee48324dc8d9e4f615a11}},
+  note         = {Loader: \url{https://github.com/samyama-ai/mental-health-kg}}
+}
+```
+
+**DOI: to be added once minted.** Release v1.0 is being deposited on Zenodo with its data
+files and a SHA-256 manifest. The DOI goes into this section and into `CITATION.cff` once the
+deposit is published; until then, cite the pinned revision above.
+
+Credit the upstream data as well. FindTreatment.gov (SAMHSA), NPPES (CMS) and HRSA HPSA data
+are US federal government works. The simulated population was generated with Synthea (The MITRE
+Corporation, Apache-2.0).
+
 ## License
 
 Apache 2.0 covers the **code** in this repository — see [`LICENSE`](LICENSE). The **data** is a
