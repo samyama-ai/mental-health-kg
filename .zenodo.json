@@ -15,12 +15,13 @@
  "creators": [
   {
    "name": "Katineedi, Ajay",
-   "affiliation": "Samyama"
+   "affiliation": "VaidhyaMegha Private Limited"
   }
  ],
- "license": "other-open",
+ "license": "other-at",
  "access_right": "open",
  "version": "1.0",
+ "publication_date": "2026-08-29",
  "keywords": [
   "knowledge-graph",
   "samyama",
@@ -46,5 +47,5 @@
    "resource_type": "software"
   }
  ],
- "notes": "Data licence: open: three US federal sources (public domain) and a simulated population generated with Synthea (Apache-2.0); no source restricts redistribution. The loader code in the GitHub repository is Apache-2.0, which does not cover the data. Attribution: FindTreatment.gov (SAMHSA), NPPES (CMS) and HRSA HPSA data are US federal government works. The simulated population was generated with Synthea (The MITRE Corporation, Apache-2.0)."
+ "notes": "Data licence: attribution required: three US federal sources (public domain) and a simulated population generated with Synthea, whose Apache-2.0 licence asks for attribution; no source restricts redistribution. The loader code in the GitHub repository is Apache-2.0, which does not cover the data. Attribution: FindTreatment.gov (SAMHSA), NPPES (CMS) and HRSA HPSA data are US federal government works. The simulated population was generated with Synthea (The MITRE Corporation, Apache-2.0)."
 }

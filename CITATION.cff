@@ -7,8 +7,8 @@ date-released: "2026-08-29"
 authors:
   - family-names: "Katineedi"
     given-names: "Ajay"
-    affiliation: "Samyama"
-# No SPDX licence fits the data, so `license` is left out: open: three US federal sources (public domain) and a simulated population generated with Synthea (Apache-2.0); no source restricts redistribution.
+    affiliation: "VaidhyaMegha Private Limited"
+# No SPDX licence fits the data, so `license` is left out: attribution required: three US federal sources (public domain) and a simulated population generated with Synthea (Apache-2.0, which asks for attribution); no source restricts redistribution.
 # See the README's License section and the dataset card.
 repository-code: "https://github.com/samyama-ai/mental-health-kg"
 repository-artifact: "https://huggingface.co/datasets/VaidhyaMegha/mental-health-kg/tree/75a3da9a280cc723ff1ee48324dc8d9e4f615a11"
