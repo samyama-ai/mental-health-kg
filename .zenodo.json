@@ -1,0 +1,54 @@
+{
+ "_comment": [
+  "Zenodo deposit metadata for mental-health-kg release v1.0 (KG-06). Prepared 2026-12-29.",
+  "The deposit carries the data, not only the source: the files of the pinned Hugging Face",
+  "revision in related_identifiers, plus a MANIFEST.sha256 of them. It is made from",
+  "the organisation's Zenodo account, not by the GitHub-release integration, which archives",
+  "source only.",
+  "ORCIDs are listed only for creators who have given one; the others can be added by a",
+  "metadata edit after the deposit. The deposit itself is made and published by a person.",
+  "The relation to the Hugging Face revision is isDerivedFrom, not isIdenticalTo: the deposit",
+  "holds that revision's files byte for byte, plus MANIFEST.sha256, with folders flattened in",
+  "the file names, so the two file sets are not the same.",
+  "Creators are the people whose commits built the graph, read from this repository's history; confirm the list before the deposit."
+ ],
+ "title": "Mental Health Knowledge Graph",
+ "upload_type": "dataset",
+ "description": "<p>US behavioural-health provision as a property graph: which facilities exist and what they offer, which clinicians are licensed to practise, where the federal government designates a shortage, and a simulated population to measure coverage against. 113,710 nodes and 1,665,153 edges from FindTreatment.gov (SAMHSA), the NPPES NPI Registry (CMS) and HRSA shortage areas; licence numbers are removed and every patient is synthetic (Synthea).</p><p>This deposit is release v1.0 as published on Hugging Face (VaidhyaMegha/mental-health-kg, revision 75a3da9a280c): the node and edge CSVs, byte for byte, with a MANIFEST.sha256 listing every file's SHA-256 (sizes are in the Zenodo file list). This release has no Samyama Graph snapshot (.sgsnap). The loader that rebuilds the graph from its sources is at https://github.com/samyama-ai/mental-health-kg.</p>",
+ "creators": [
+  {
+   "name": "Katineedi, Ajay",
+   "affiliation": "VaidhyaMegha Private Limited"
+  }
+ ],
+ "license": "other-at",
+ "access_right": "open",
+ "version": "1.0",
+ "publication_date": "2026-08-29",
+ "keywords": [
+  "knowledge-graph",
+  "samyama",
+  "property-graph",
+  "mental health",
+  "behavioural health",
+  "health systems",
+  "NPPES",
+  "HRSA",
+  "Synthea"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://huggingface.co/datasets/VaidhyaMegha/mental-health-kg/tree/75a3da9a280cc723ff1ee48324dc8d9e4f615a11",
+   "relation": "isDerivedFrom",
+   "scheme": "url",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://github.com/samyama-ai/mental-health-kg",
+   "relation": "isSupplementedBy",
+   "scheme": "url",
+   "resource_type": "software"
+  }
+ ],
+ "notes": "Data licence: attribution required: three US federal sources (public domain) and a simulated population generated with Synthea, whose Apache-2.0 licence asks for attribution; no source restricts redistribution. The loader code in the GitHub repository is Apache-2.0, which does not cover the data. Attribution: FindTreatment.gov (SAMHSA), NPPES (CMS) and HRSA HPSA data are US federal government works. The simulated population was generated with Synthea (The MITRE Corporation, Apache-2.0)."
+}
